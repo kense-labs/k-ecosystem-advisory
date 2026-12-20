@@ -1,0 +1,8 @@
+{
+  "scope": "安全与维护公告受影响版本区间匹配器，核对已安装版本是否落入受影响闭区间 [min_aff, max_aff] 并统计命中公告数。",
+  "domain": "已安装版本跨越受影响区间边界与倒置公告区间共 16 组公告订阅验证。",
+  "mutant": [
+    "        if installed_ver >= min_aff[i] && installed_ver <= max_aff[i] { hits += 1; }",
+    "        if installed_ver > min_aff[i] && installed_ver < max_aff[i] { hits += 1; }"
+  ]
+}
