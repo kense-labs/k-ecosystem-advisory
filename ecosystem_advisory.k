@@ -1,7 +1,7 @@
 namespace ecosystem_advisory;
 
 import std;
-import .internal.core;
+import .internal.ecosystem_advisory_core;
 
 struct AdvisoryMatch {
     ok:             bool = false,
@@ -16,7 +16,7 @@ fn advisory_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn read_advisories(installed_ver: i64, min_aff: const i64[:], max_aff: const i64[:], n: i64) -> AdvisoryMatch {
-    if installed_ver < 0 || n <= 0 || n > min_aff.len || n > max_aff.len || !core::ranges_valid(min_aff, max_aff, n) {
+    if installed_ver < 0 || n <= 0 || n > min_aff.len || n > max_aff.len || !ecosystem_advisory_core::ranges_valid(min_aff, max_aff, n) {
         return AdvisoryMatch { ok: false, rc: 1, .. };
     }
     var hits: i64 = 0;

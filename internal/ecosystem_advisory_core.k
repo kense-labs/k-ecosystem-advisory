@@ -1,4 +1,4 @@
-namespace core;
+namespace ecosystem_advisory_core;
 
 import std;
 

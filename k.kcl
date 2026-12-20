@@ -1,6 +1,6 @@
 package {
     name = "ecosystem_advisory"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1998 K 维护公告订阅 (行业与生态 / 生态治理)"
